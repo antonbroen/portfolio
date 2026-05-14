@@ -1,0 +1,98 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  background-color: #1e1e1e;
+  padding: 15px 0;
+  z-index: 1000;
+  font-family: 'Share Tech', monospace;
+  font-size: large;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: var(--accent);
+}
+
+/* Add/update these media queries in your existing Navbar.css */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 12px 16px;
+    
+  }
+  
+  .navbar ul {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .navbar li a {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+  
+  .theme-switcher,
+  .lang-switcher {
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+    border-radius: 50%; /* Ensure circular shape */
+  }
+  
+  .theme-switcher {
+    border-radius: 50% !important; /* Force circular for theme switcher */
+  }
+  
+  .lang-flag {
+    width: 16px !important;
+    height: 16px !important;
+    margin-right: 4px !important;
+  }
+  
+  .lang-label {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    padding: 10px 12px;
+  }
+  
+  .navbar ul {
+    gap: 8px;
+  }
+  
+  .navbar li a {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  
+  .theme-switcher,
+  .lang-switcher {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%; /* Ensure circular shape */
+  }
+  
+  .theme-switcher {
+    border-radius: 50% !important; /* Force circular for theme switcher */
+  }
+}

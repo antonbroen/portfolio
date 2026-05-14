@@ -1,0 +1,270 @@
+{
+    "nav": {
+    "home": "Hem",
+    "about": "Om mig",
+    "projects": "Projekt",
+    "contact": "Kontakt",
+    "backToHome": "Tillbaka till Hem"
+  },
+  "hero": {
+    "greeting": "Hej, jag är Anton",
+    "subtitle": "UX-Designer | Frontend-utvecklare | Creator"
+  },
+  "about": {
+    "title": "Om Mig",
+    "professional": {
+      "title": "Professionell Bakgrund",
+      "description": "Jag är en passionerad utvecklare och designer med starkt fokus på att bygga rena, moderna och användarcentrerade digitala upplevelser. Med en bakgrund som kombinerar grafisk design, frontend-utveckling och interaktionsdesign närmar jag mig utmaningar från både kreativa och tekniska perspektiv.",
+      "currentStatus": "Nuvarande Status",
+      "statusDesc": "Jag är för närvarande i mitt sista år av en Civilingenjörsexamen i Interaktion och Design på Umeå Universitet. Jag är ivrig att applicera mina färdigheter på verkliga projekt när jag förbereder mig för mitt examensarbete och professionella karriär.",
+      "education": "Utbildning",
+      "university": "Umeå Universitet — Civilingenjör i Interaktion och Design (2021–2026)",
+      "skillset": "Kompetenser",
+      "skills": {
+        "frontend": "Frontend: HTML, CSS, JavaScript, React",
+        "design": "Design: Figma, Adobe Creative Suite",
+        "versionControl": "Versionshantering: Git, GitHub",
+        "uxMethods": "UX-metoder: UX-forskning, Prototyper, Wireframing, Användarcentrerad Design",
+        "methodologies": "Metodologier: Agile, Servicedesign, Sprint-planering"
+      }
+    },
+    "personal": {
+      "title": "Personlig Sida",
+      "description": "Jag tycker om att samarbeta i tvärdisciplinära team, förvandla komplexa problem till intuitiva lösningar och kontinuerligt lära mig nya verktyg och tekniker för att förbättra mitt hantverk.",
+      "drives": "Vad Driver Mig",
+      "drivesDesc": "Jag brinner för att skapa digitala upplevelser som gör en meningsfull skillnad. Jag tror att bra design ska vara tillgänglig, genomtänkt och lösa verkliga problem för verkliga människor.",
+      "beyond": "Utanför Arbetet..",
+      "beyondDesc": "Utanför arbete och studier älskar jag att utforska naturen genom vandring och fotografering. När jag inte sitter och designar eller kodar ägnar jag gärna tid åt träning och matlagning. Jag har ett stort intresse för musik och bra film, och letar alltid efter ny kreativ inspiration i vardagen.",
+      "interests": "Intressen",
+      "interestsList": {
+        "photography": "Naturfotografering och vandring",
+        "music": "Musikproduktion och upptäckter",
+        "film": "Filmanalys och cinematografi",
+        "travel": "Resor och kulturell utforskning"
+      }
+    }
+  },
+  "contact": {
+    "title": "Kontakta Mig",
+    "subtitle": "Jag är alltid öppen för att diskutera nya möjligheter, samarbeten, eller bara ha ett samtal om design och teknik. Hör gärna av dig!",
+    "name": "Namn",
+    "email": "E-post",
+    "message": "Meddelande",
+    "messagePlaceholder": "Ditt meddelande här...",
+    "send": "Skicka Meddelande",
+    "phoneNumber": "Telefonnummer",
+    "copyClipboard": "Kopiera till Urklipp",
+    "close": "Stäng",
+    "characters": "tecken",
+    "sending": "Skickar...",
+    "successMessage": "Meddelandet skickades! Jag återkommer snart.",
+    "errorMessage": "Kunde inte skicka meddelandet. Försök igen eller kontakta mig direkt."
+  },
+  "footer": {
+    "copyright": "antonbroen | 2025"
+    
+  },
+  "projects": {
+    "title": "Projekt",
+    "subtitle": "Se mitt galleri av utvalda projekt nedan. Klicka på något projekt för att se fler detaljer och läsa om mitt arbete.",
+    "viewAll": "Se Alla Projekt",
+    "myProjects": "Mina Projekt",
+    "casesResearch": "Case och Forskning",
+    "backToTop": "Tillbaka till Toppen",
+    "projectTitles": {
+      "ecu": "Social Platform for Accessible Employment — ECU Collaboration",
+      "research": "Forskningsuppsats - Evaluating the Perceived Value of Virtual Rewards",
+      "skrivert": "skrivert — Digital Tool for Transcripting",
+      "cinesphere": "Fullstack Web App Project — Movie Database",
+      "farkle": "Farkle Dice Game (Android App)"
+    },
+    "projectTypes": {
+      "uiUx": "UI/UX Design & Användarforskning",
+      "research": "Akademisk Forskningsuppsats",
+      "webApp": "Webbapplikationsutveckling",
+      "fullstack": "Fullstack Webbapplikation"
+    },
+    "roles": {
+      "leadDesigner": "Huvuddesigner, UX-forskare",
+      "leadResearcher": "Huvudforskare, Författare",
+      "frontendDev": "Frontend-utvecklare, UI-designer",
+      "fullstackDev": "Fullstack-utvecklare, UI/UX-designer",
+      "uxResearcher": "Prototyper, Användartester, Intervjuare",
+      "mobileAppDev": "Mobilappsutvecklare, UX-designer, Prototyper, Implementation"
+    },
+    "tools": {
+      "figmaResearch": "Figma, Användarforskning, Prototyper",
+      "latex": "LaTeX",
+      "reactCss": "React, CSS, JavaScript",
+      "fullstackTools": "Visual Studio, SQL, ASP.NET",
+      "figmaReactNative": "Figma, React Native, Supabase, Git",
+      "androidStudio": "Android Studio (Kotlin), Figma, XML Layouts"
+    },
+    "durations": {
+      "sixMonths": "6 månader",
+      "twoMonths": "2 månader",
+      "threeMonths": "3 månader",
+      "fourWeeks": "4 veckor",
+      "eighteenWeeks": "18 veckor",
+      "eightWeeks": "8-10 veckor"
+    },
+    "dates": {
+      "marMay2025": "Mar 2025 - Maj 2025",
+      "janMay2024": "Jan 2024 - Maj 2024",
+      "may2024": "Maj 2024",
+      "aug2025": "Aug 2025",
+      "augJan2025": "Aug 2024 - Jan 2025"
+    },
+    "details": {
+      "type": "Typ",
+      "role": "Roll",
+      "tools": "Verktyg",
+      "duration": "Varaktighet",
+      "teamProject": "Teamprojekt",
+      "individualProject": "Individuellt projekt"
+    },
+    "sections": {
+      "overview": "Projektöversikt",
+      "goals": "Mål",
+      "keyFeatures": "Huvudfunktioner",
+      "techStack": "Teknikstack",
+      "impact": "Påverkan & Resultat",
+      "reflection": "Reflektion",
+      "keyAchievements": "Huvudsakliga prestationer",
+      "designProcess": "Designprocess",
+      "deliverables": "Resultat och Leveranser"
+    },
+    "viewPdf": "Visa Fullständig Forskningsuppsats (PDF)",
+    "viewLive": "Visa Live-applikation",
+    "viewGithub": "Visa på GitHub",
+    
+    "ecu": {
+      "overview": "Detta projekt var ett samarbete med Edith Cowan University (ECU) i Australien, där vårt team utvecklade en social plattform designad för att främja tillgängliga arbetsmöjligheter. Projektet fokuserade på att skapa inkluderande digitala upplevelser som kopplar samman arbetssökande med funktionsnedsättningar till meningsfull sysselsättning samtidigt som det främjar samhällsstöd.",
+      "research": "Genom omfattande användarforskning och intressentintervjuer identifierade vi viktiga hinder på den nuvarande arbetsmarknaden för personer med funktionsnedsättningar och designade lösningar som adresserar både praktiska och sociala utmaningar i arbetssökandet.",
+      "goals": "Det primära målet var att designa och prototypa en mobilapplikation som skulle tjäna som både en plattform för arbetssökande och ett socialt gemenskapsrum. Appen behövde vara helt tillgänglighetsanpassad, intuitiv och ge värde till både arbetssökande och arbetsgivare som är engagerade i inkluderande anställningsmetoder.",
+      "responsibilities": {
+        "design": "Ledde UI/UX-designprocessen från initial koncept till högupplösta prototyper",
+        "development": "Bidrog till React Native-utveckling och implementation",
+        "collaboration": "Arbetade nära ECU-intressenter och internationella teammedlemmar",
+        "accessibility": "Säkerställde att alla designbeslut prioriterade tillgänglighet och inkluderande designprinciper"
+      },
+      "featuresIntro": "Applikationen inkluderade flera nyckelfunktioner designade för att adressera våra målanvändares specifika behov",
+      "features": {
+        "jobListings": "Tillgänglighetsanpassade jobblistor med detaljerad information om anpassningar",
+        "community": "Sociala gemenskapsfunktioner för stöd från kollegor och nätverkande",
+        "profiles": "Omfattande användarprofiler som lyfter fram färdigheter och tillgänglighetsbehov",
+        "authentication": "Säker användarautentisering och dataskydd"
+      },
+      "development": "",
+      "tech": {
+        "figma": "Figma - UI/UX Design och Prototyper",
+        "figjam": "FigJam - Kollaborativ Idebildning och Användarresekartor",
+        "reactNative": "React Native - Mobilappsutveckling",
+        "supabase": "Supabase - Backend-tjänster och Databas",
+        "materialUI": "React Native UI-bibliotek - Komponentutveckling"
+      },
+      "impact": "Projektet levererade framgångsrikt en funktionell prototyp som mottogs väl av ECU-intressenter. Designlösningarna vi utvecklade har potential för verklig implementation och skulle kunna påverka anställningstillgänglighet i Australien avsevärt.",
+      "reflection": "Detta projekt förstärkte vikten av inkluderande design och lärde mig värdefulla lektioner om internationellt samarbete. Att arbeta med ett internationellt team presenterade unika utmaningar inom koordination och kommunikation, men gav också värdefull erfarenhet av globalt samarbete och interkulturella designöverväganden. Att arbeta med användare som har olika tillgänglighetsbehov pressade mig att tänka bortom konventionella designmönster och skapa verkligt tillgängliga lösningar.",
+      "achievements": {
+        "prototype": "Levererade en helt funktionell mobilappsprototyp med omfattande tillgänglighetsfunktioner",
+        "userTesting": "Genomförde framgångsrika användartestsessioner som validerade vår designapproach",
+        "collaboration": "Hanterade framgångsrikt internationellt teamsamarbete över olika tidszoner och kulturella kontexter"
+      }
+    },
+
+    "skrivert": {
+      "overview": "skrivert utvecklades som en omfattande lösning för effektiva transkriptionstjänster, som adresserade det växande behovet av tillgängliga och användarvänliga transkriptionsverktyg inom akademiska och professionella miljöer. Detta projekt var del av en större kurs om interaktionsdesign och människa-dator-interaktion.",
+      "goals": "Målet var att skapa ett digitalt verktyg som skulle effektivisera transkriptionsprocessen, göra den mer effektiv och tillgänglig för användare med varierande teknisk bakgrund. Vi fokuserade på att förstå användarnas smärtsamma punkter i befintliga transkriptionsarbetsflöden och designa lösningar som skulle förbättra användarupplevelsen avsevärt.",
+      "process": "Vår approach var djupt rotad i användarcentrerade designprinciper, som inkorporerade omfattande forskning, iterativ prototypframställning och kontinuerlig användarfeedback genom hela utvecklingsprocessen.",
+      "responsibilitiesIntro": "Mina primära ansvarsområden i detta projekt inkluderade",
+      "responsibilities": {
+        "research": "Genomföra omfattande användarforskning inklusive intervjuer, undersökningar och konkurrentanalys",
+        "prototyping": "Skapa wireframes, mockups och interaktiva prototyper med Figma",
+        "interviews": "Planera och genomföra användarintervjuer för att validera designbeslut",
+        "collaboration": "Arbeta nära teammedlemmar för att integrera feedback och iterera på designer"
+      },
+      "designProcess": "Designprocessen följde en strukturerad approach: började med omfattande användarforskning för att förstå nuvarande transkriptionsarbetsflöden, följt av idéskapande sessioner för att generera potentiella lösningar, wireframing för att etablera informationsarkitektur, och slutligen högupplöst prototypframställning för att testa och validera våra koncept.",
+      "outcome": "Slutprodukten var ett omfattande digitalt transkriptionsverktyg som adresserade de viktiga smärtsamma punkterna som identifierades i vår forskning. Verktyget presenterade ett intuitivt gränssnitt, effektiv arbetsflödeshantering och tillgänglighetsöverväganden som gjorde transkriptionsuppgifter avsevärt mer hanterbara för våra målanvändare.",
+      "insights": "Genom detta projekt fick jag värdefulla insikter om vikten av att förstå befintliga användararbetsflöden innan man föreslår digitala lösningar. Vi lärde oss att framgångsrika digitala verktyg måste sömlöst integreras i etablerade praktiker samtidigt som de ger tydliga förbättringar över nuvarande metoder.",
+      "methodology": "Vi använde en blandad metodapproach, som kombinerade kvantitativ data från användarundersökningar med kvalitativa insikter från djupgående intervjuer. Denna metodik tillät oss att validera våra antaganden samtidigt som vi upptäckte oväntade användarbehov och preferenser.",
+      "deliverables": {
+        "prototype": "Högupplöst interaktiv prototyp som demonstrerar kärnfunktionalitet",
+        "testing": "Omfattande användartestresultat och rekommendationer",
+        "research": "Detaljerad användarforskningsrapport med insikter och rekommendationer",
+        "brochure": "Professionella presentationsmaterial för intressentkommunikation"
+      },
+      "reflection": "Detta projekt var särskilt värdefullt för att utveckla mina färdigheter inom användarforskning och iterativ design. Erfarenheten av att arbeta direkt med slutanvändare genom hela designprocessen förstärkte vikten av empati i design och lärde mig att ifrågasätta antaganden i varje steg av processen."
+    },
+
+    "cinesphere": {
+      "overview": "CineSphere är en fullstack-webbapplikation som fungerar som en omfattande filmdatabas och upptäcktsplattform. Byggd som ett personligt projekt för att utforska moderna webbutvecklingsteknologier, kombinerar den en robust backend-API med ett intuitivt frontend-gränssnitt för filmentusiaster.",
+      "features": {
+        "database": "Omfattande filmdatabas med detaljerad information, betyg och recensioner",
+        "matching": "Personaliserat filmrekommendationssystem baserat på användarpreferenser",
+        "api": "RESTful API-integration för realtidsfilmdata och användarinteraktioner",
+        "authentication": "Säker användarautentisering och personaliserade användarprofiler",
+        "responsive": "Helt responsiv design optimerad för desktop och mobila enheter"
+      },
+      "reflection": "Detta projekt var en utmärkt möjlighet att tillämpa fullstack-utvecklingsfärdigheter i ett praktiskt sammanhang. Att bygga CineSphere lärde mig värdefulla lektioner om API-design, databasoptimering och att skapa sömlösa användarupplevelser över olika enheter. Projektet förstärkte också vikten av ren kodarkitektur och korrekta versionskontrollpraxis."
+    },
+
+    "farkle": {
+      "overview": "En Android-mobilapplikation implementation av det klassiska tärningsspelet Farkle, utvecklad med Kotlin och Android Studio. Detta projekt fokuserade på att skapa en engagerande mobilspelupplevelse samtidigt som det utforskade mobil-UI/UX-designprinciper och Android-utvecklingsbästa praxis.",
+      "goals": {
+        "gameLoop": "Implementera en komplett, buggfri spelloop som följer traditionella Farkle-regler",
+        "interface": "Designa ett intuitivt och visuellt tilltalande mobilgränssnitt",
+        "ux": "Skapa smidiga användarinteraktioner och engagerande spelupplevelse",
+        "features": "Utveckla ytterligare funktioner som spelaranpassning och spelstatistik",
+        "persistence": "Implementera databeständighet för spelframsteg och användarpreferenser"
+      },
+      "features": {
+        "startScreen": "Välkomnande startskärm med spelinställningar och spelarkonfigurationsalternativ",
+        "gameplay": "Komplett implementation av Farkle-regler med intuitiv tärningsval och poängsättning",
+        "avatars": "Anpassningsbara spelaravatarer och personaliseringsalternativ",
+        "feedback": "Tydlig visuell och ljudfeedback för spelhandlingar och poängsättning",
+        "persistence": "Lokal datalagring för spelframsteg och användarprestation"
+      },
+      "processTitle": "Utvecklingsprocess",
+      "process": {
+        "research": "Spelregelforskning",
+        "researchDesc": "Analyserade traditionella Farkle-regler och studerade befintliga digitala implementationer",
+        "wireframing": "UI/UX Design",
+        "wireframingDesc": "Skapade wireframes och mockups med fokus på mobil-första designprinciper",
+        "prototyping": "Snabb Prototypframställning",
+        "prototypingDesc": "Byggde funktionella prototyper för att testa spelmekanik och användarflöde",
+        "testing": "Användartestning",
+        "testingDesc": "Genomförde testsessioner med målanvändare för att förfina spel och gränssnitt"
+      },
+      "uxTitle": "UX-överväganden",
+      "ux": {
+        "material": "Implementerade Material Design-principer för konsekvent Android-upplevelse",
+        "smallScreens": "Optimerade gränssnittslayout för olika Android-skärmstorlekar och orienteringar",
+        "accessibility": "Inkorporerade tillgänglighetsfunktioner för användare med olika förmågor"
+      },
+      "reflection": "Att utveckla denna Android-applikation gav praktisk erfarenhet av mobil utvecklingsbegränsningar och möjligheter. Projektet lärde mig värdefulla lektioner om touchgränssnittdesign, prestandaoptimering för mobila enheter, och vikten av att följa plattformsspecifika designriktlinjer. Att arbeta inom Android-ekosystemet hjälpte mig förstå de unika överväganden som krävs för mobilappsutveckling."
+    },
+
+    "research": {
+      "overview": "Denna akademiska forskningsuppsats utforskar den komplexa relationen mellan användares uppfattningar av virtuella belöningar och deras vilja att investera tid kontra pengar i digitala plattformar. Studien adresserar ett växande intresseområde inom digital ekonomi och användarbeteende, särskilt relevant inom gaming, sociala medier och digitala tjänsteplattformar.",
+      "approach": "Forskningen använde en blandad metodapproach, som kombinerade kvantitativa undersökningar med kvalitativa intervjuer för att ge en omfattande förståelse av användarmotivationer och beslutsprocesser gällande virtuella belöningar.",
+      "methodologyTitle": "Forskningsmetodik",
+      "mixedMethod": "Blandad Metodforskningsdesign",
+      "methodology": {
+        "surveys": "Storskaliga kvantitativa undersökningar för att identifiera mönster i användarbeteende och preferenser",
+        "interviews": "Djupgående kvalitativa intervjuer för att förstå underliggande motivationer och tankeprocesser",
+        "quantitative": "Statistisk analys av undersökningsdata för att identifiera signifikanta korrelationer och trender",
+        "thematic": "Tematisk analys av intervjudata för att extrahera viktiga insikter och användarmotivationer"
+      },
+      "abstractTitle": "Forskningsabstrakt - Svensk översättning",
+      "abstract": {
+        "part1": "Denna studie undersöker hur användare uppfattar och värderar virtuella belöningar i digitala plattformar, och undersöker avvägningarna mellan tidsinvestering och monetära utgifter. Genom en omfattande analys av användarbeteendemönster identifierar forskningen nyckelfaktorer som påverkar användares beslut att engagera sig med virtuella belöningssystem.",
+        "part2": "Resultaten avslöjar betydande variationer i användarpreferenser baserat på demografiska faktorer, plattformsengagemangsnivåer och individuella värdesystem. Forskningen ger värdefulla insikter i användarpsykologi och beslutsprocesser som har viktiga implikationer för plattformsdesign och monetiseringsstrategier.",
+        "part3": "Studien bidrar till den växande kunskapsmassan inom digital ekonomi och användarupplevelsesforskning, och erbjuder praktiska rekommendationer för utvecklare och designers som arbetar med virtuella belöningssystem."
+      },
+      "impact": "Forskningsresultaten har implikationer för digitala plattformsdesigners, spelutvecklare och forskare intresserade av användarmotivation och digital ekonomi. Insikterna bidrar till bättre förståelse av hur virtuella belöningar kan designas för att ge genuint värde till användare samtidigt som de stödjer hållbara affärsmodeller.",
+      "keywordsTitle": "Nyckelord",
+      "keywords": "Virtuella belöningar, Användarbeteende, Digital ekonomi, Spelpsykologi, Användarupplevelse, Monetiseringsstrategier",
+      "readPaperTitle": "Läs Hela Uppsatsen"
+    }
+  }
+}

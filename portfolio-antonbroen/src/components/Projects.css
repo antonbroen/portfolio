@@ -1,0 +1,240 @@
+.projects {
+    position: relative;
+    color: white;
+    overflow: hidden;
+    z-index: 0;
+    background: #181818; /* fallback dark background */
+    min-height: 560px; /* Changed from height to min-height */
+    height: auto; /* Allow height to grow */
+    padding: 80px 40px; /* Add padding */
+}
+
+.projects::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--projects-bg) center center / cover no-repeat, #000000;
+    opacity: 0;
+    filter: blur(8px) brightness(0.3); /* blur and dim */
+    transition: opacity 2s cubic-bezier(.4,0,.2,1);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.projects.bg-fade-in::before {
+    opacity: 1;
+}
+
+/* Add missing styles for h2, p, and button */
+.projects h2 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.projects p {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.project-list {
+    display: grid; /* Use grid consistently */
+    grid-template-columns: repeat(4, 1fr); /* 4 columns on desktop */
+    gap: 24px;
+    margin-top: 32px;
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+.project-card {
+    width: 100%;
+    height: 300px; /* Fixed height for cards */
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+}
+
+.project-link {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: #fff;
+    background: transparent;
+    border: none;
+    border-radius: 18px;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.project-thumb {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+    border-radius: 18px;
+}
+
+.project-thumb-overlay {
+    position: absolute;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: rgba(0,0,0,0.55); /* dim overlay */
+    z-index: 2;
+    pointer-events: none;
+    border-radius: 18px;
+    transition: background 0.4s, filter 0.2s, opacity 0.2s;
+}
+
+.project-link:hover .project-thumb-overlay {
+    background: rgba(0,0,0,0); /* remove dim */
+}
+
+.project-title {
+    position: relative;
+    z-index: 3;
+    padding: 14px 12px 18px 12px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    background: rgba(24, 24, 24, 0.4); /* transparent by default */
+    border-radius: 12px;
+    margin: 0 12px 18px 12px;
+    transition: background 0.4s;
+}
+
+.project-link:hover .project-title {
+    background: rgba(24, 24, 24, 0.8); /* show bg on hover */
+    backdrop-filter: blur(6px);          /* blur behind */
+    -webkit-backdrop-filter: blur(6px);  /* for Safari */
+}
+
+.view-all-projects-btn {
+    display: block;
+    margin: 40px auto 0;
+    padding: 15px 30px;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.view-all-projects-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1200px) {
+    .project-list {
+        grid-template-columns: repeat(3, 1fr); /* 3 columns on medium screens */
+        gap: 20px;
+    }
+}
+
+@media (max-width: 968px) {
+    .project-list {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablets */
+        gap: 20px;
+    }
+    
+    .project-card {
+        height: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 60px 20px;
+        min-height: auto; /* Remove min-height constraint */
+    }
+    
+    .projects h2 {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+    
+    .projects p {
+        font-size: 1rem;
+        margin-bottom: 30px;
+    }
+    
+    .project-list {
+        grid-template-columns: repeat(2, 1fr); /* Keep 2 columns on mobile landscape */
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+    
+    .project-card {
+        height: 250px;
+    }
+    
+    .project-title {
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    .view-all-projects-btn {
+        padding: 12px 24px;
+        font-size: 14px;
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects {
+        padding: 40px 16px;
+    }
+    
+    .projects h2 {
+        font-size: 2rem;
+    }
+    
+    .project-list {
+        grid-template-columns: 1fr; /* Single column on small phones */
+        gap: 16px;
+        margin-bottom: 30px;
+    }
+    
+    .project-card {
+        height: 200px;
+    }
+    
+    .project-title {
+        font-size: 13px;
+        padding: 10px;
+    }
+    
+    .view-all-projects-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+        width: 100%;
+        margin-top: 20px;
+    }
+}

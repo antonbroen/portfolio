@@ -1,0 +1,61 @@
+:root {
+  --accent: #16432d;
+  --accent-light: #218c5b;
+  --accent-bg: #181818;
+  --projects-bg: url('../public/projectsbg.webp');
+}
+
+.theme-lavender {
+  --accent: #7c4dff;
+  --accent-light: #b39ddb;
+  --accent-bg: #2e224b;
+  --projects-bg: url('../public/projectsbg2.webp');
+}
+
+.theme-azure {
+  --accent: #2196f3;
+  --accent-light: #64b5f6;
+  --accent-bg: #1e2a38;
+  --projects-bg: url('../public/projectsbg3.webp');
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.section-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 48px 16px 56px 16px;
+  box-sizing: border-box;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* Dark scrollbar for Chrome, Edge, Safari */
+body::-webkit-scrollbar {
+  width: 12px;
+  background: #222;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border-radius: 8px;
+  border: 2px solid #222;
+}
+
+body::-webkit-scrollbar-track {
+  background: #222;
+}
+
+/* For Firefox */
+html, body {
+  scrollbar-color: #303030 #000000;
+  scrollbar-width: thin;
+}

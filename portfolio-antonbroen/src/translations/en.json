@@ -1,0 +1,269 @@
+{
+    "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "contact": "Contact",
+    "backToHome": "Back to Home"
+  },
+  "hero": {
+    "greeting": "Hi, I'm Anton",
+    "subtitle": "UX Designer | Frontend Developer | Creator"
+  },
+  "about": {
+    "title": "About Me",
+    "professional": {
+      "title": "Professional Background",
+      "description": "I am a passionate developer and designer with a strong focus on building clean, modern, and user-centered digital experiences. With a background that bridges graphic design, frontend development, and interaction design, I approach challenges from both creative and technical perspectives.",
+      "currentStatus": "Current Status",
+      "statusDesc": "I am currently in the final year of a Master of Science in Interaction Design and Technology at Umeå University, Sweden, and I am excited to apply my skills to real-world projects as I prepare for my thesis and professional career.",
+      "education": "Education",
+      "university": "Umeå University — MSc in Interaction Design and Technology (2021–2026)",
+      "skillset": "Skillset",
+      "skills": {
+        "frontend": "Frontend: HTML, CSS, JavaScript, React",
+        "design": "Design: Figma, Adobe Creative Suite",
+        "versionControl": "Version Control: Git, GitHub",
+        "uxMethods": "UX Methods: UX Research, Prototyping, Wireframing, User-Centered Design",
+        "methodologies": "Methodologies: Agile, Service Design, Sprint Planning"
+      }
+    },
+    "personal": {
+      "title": "Personal Side",
+      "description": "I enjoy collaborating in multidisciplinary teams, turning complex problems into intuitive solutions, and continuously learning new tools and technologies to improve my craft.",
+      "drives": "What Drives Me",
+      "drivesDesc": "I'm passionate about creating digital experiences that make a meaningful impact. I believe that good design should be accessible, thoughtful, and solve real problems for real people.",
+      "beyond": "Beyond Work",
+      "beyondDesc": "Outside of work and studies, I love exploring nature through hiking and photography. I have a keen interest in music and good film, and I'm always looking for new creative inspiration in everyday life.",
+      "interests": "Interests",
+      "interestsList": {
+        "photography": "Nature photography and hiking",
+        "music": "Music production and discovery",
+        "film": "Film analysis and cinematography",
+        "travel": "Travel and cultural exploration"
+      }
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "I'm always open to discussing new opportunities, collaborations, or just having a conversation about design and technology. Feel free to reach out!",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "messagePlaceholder": "Your message here...",
+    "send": "Send Message",
+    "phoneNumber": "Phone Number",
+    "copyClipboard": "Copy to Clipboard",
+    "close": "Close",
+    "characters": "characters",
+    "sending": "Sending...",
+    "successMessage": "Message sent successfully! I'll get back to you soon.",
+    "errorMessage": "Failed to send message. Please try again or contact me directly."
+  },
+  "footer": {
+    "copyright": "antonbroen | 2025"
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "View my gallery of selected projects below. Click on any project to see more details and read about my work.",
+    "viewAll": "View All Projects",
+    "myProjects": "My Projects",
+    "casesResearch": "Cases and Research",
+    "backToTop": "Back to Top",
+    "projectTitles": {
+      "ecu": "Social Platform for Accessible Employment — ECU Collaboration",
+      "research": "Research Paper - Evaluating the Perceived Value of Virtual Rewards",
+      "skrivert": "skrivert — Digital Tool for Transcripting",
+      "cinesphere": "Fullstack Web-app Project — Movie Database",
+      "farkle": "Farkle Dice Game (Android App)"
+    },
+    "projectTypes": {
+      "uiUx": "UI/UX Design & User Research",
+      "research": "Academic Research Paper",
+      "webApp": "Web Application Development",
+      "fullstack": "Fullstack Web Application"
+    },
+    "roles": {
+      "leadDesigner": "Lead Designer, UX Researcher",
+      "leadResearcher": "Lead Researcher, Author",
+      "frontendDev": "Frontend Developer, UI Designer",
+      "fullstackDev": "Fullstack Developer, UI/UX Designer",
+      "uxResearcher": "Prototyping, User Testing, Interviewer",
+      "mobileAppDev": "Mobile App Developer, UX Designer, Prototyping, Implementation"
+    },
+    "tools": {
+      "figmaResearch": "Figma, User Research, Prototyping",
+      "latex": "LaTeX",
+      "reactCss": "React, CSS, JavaScript",
+      "fullstackTools": "Visual Studio, SQL, ASP.NET",
+      "figmaReactNative": "Figma, React Native, Supabase, Git",
+      "androidStudio": "Android Studio (Kotlin), Figma, XML Layouts"
+    },
+    "durations": {
+      "sixMonths": "6 months",
+      "twoMonths": "2 months",
+      "threeMonths": "3 months",
+      "fourWeeks": "4 weeks",
+      "eighteenWeeks": "18 weeks",
+      "eightWeeks": "8-10 weeks"
+    },
+    "dates": {
+      "marMay2025": "Mar 2025 - May 2025",
+      "janMay2024": "Jan 2024 - May 2024",
+      "may2024": "May 2024",
+      "aug2025": "Aug 2025",
+      "augJan2025": "Aug 2024 - Jan 2025"
+    },
+    "details": {
+      "type": "Type",
+      "role": "Role",
+      "tools": "Tools",
+      "duration": "Duration",
+      "teamProject": "Team project",
+      "individualProject": "Individual project"
+    },
+    "sections": {
+      "overview": "Project Overview",
+      "goals": "Goals",
+      "keyFeatures": "Key Features",
+      "techStack": "Tech Stack",
+      "impact": "Impact & Outcomes",
+      "reflection": "Reflection",
+      "keyAchievements": "Key achievements",
+      "designProcess": "Design Process",
+      "deliverables": "Result and Deliverables"
+    },
+    "viewPdf": "View Full Research Paper (PDF)",
+    "viewLive": "View Live Application",
+    "viewGithub": "View on GitHub",
+    
+    "ecu": {
+      "overview": "This project was a collaborative effort with Edith Cowan University (ECU) in Australia, where our team developed a social platform designed to promote accessible employment opportunities. The project focused on creating inclusive digital experiences that connect job seekers with disabilities to meaningful employment while fostering community support.",
+      "research": "Through extensive user research and stakeholder interviews, we identified key barriers in the current job market for people with disabilities and designed solutions that address both practical and social challenges in employment seeking.",
+      "goals": "The primary goal was to design and prototype a mobile application that would serve as both a job-seeking platform and a social community space. The app needed to be fully accessible, intuitive, and provide value to both job seekers and employers committed to inclusive hiring practices.",
+      "responsibilities": {
+        "design": "Led the UI/UX design process from initial concept to high-fidelity prototypes",
+        "development": "Contributed to React Native development and implementation",
+        "collaboration": "Worked closely with ECU stakeholders and international team members",
+        "accessibility": "Ensured all design decisions prioritized accessibility and inclusive design principles"
+      },
+      "featuresIntro": "The application included several key features designed to address the specific needs of our target users",
+      "features": {
+        "jobListings": "Accessible job listings with detailed accommodation information",
+        "community": "Social community features for peer support and networking",
+        "profiles": "Comprehensive user profiles highlighting skills and accessibility needs",
+        "authentication": "Secure user authentication and data protection"
+      },
+      "development": "",
+      "tech": {
+        "figma": "Figma - UI/UX Design and Prototyping",
+        "figjam": "FigJam - Collaborative Ideation and User Journey Mapping",
+        "reactNative": "React Native - Mobile App Development",
+        "supabase": "Supabase - Backend Services and Database",
+        "materialUI": "React Native UI Libraries - Component Development"
+      },
+      "impact": "The project successfully delivered a functional prototype that was well-received by ECU stakeholders. The design solutions we developed have potential for real-world implementation and could significantly impact employment accessibility in Australia.",
+      "reflection": "This project reinforced the importance of inclusive design and taught me valuable lessons about international collaboration. Working with an international team presented unique challenges in coordination and communication, but also provided valuable experience in global collaboration and cross-cultural design considerations. Working with users who have diverse accessibility needs pushed me to think beyond conventional design patterns and create truly accessible solutions.",
+      "achievements": {
+        "prototype": "Delivered a fully functional mobile app prototype with comprehensive accessibility features",
+        "userTesting": "Conducted successful user testing sessions that validated our design approach",
+        "collaboration": "Successfully managed international team collaboration across different time zones and cultural contexts"
+      }
+    },
+
+    "skrivert": {
+      "overview": "skrivert was developed as a comprehensive solution for efficient transcription services, addressing the growing need for accessible and user-friendly transcription tools in academic and professional settings. This project was part of a larger course on interaction design and human-computer interaction.",
+      "goals": "The goal was to create a digital tool that would streamline the transcription process, making it more efficient and accessible for users with varying technical backgrounds. We focused on understanding user pain points in existing transcription workflows and designing solutions that would significantly improve the user experience.",
+      "process": "Our approach was deeply rooted in user-centered design principles, incorporating extensive research, iterative prototyping, and continuous user feedback throughout the development process.",
+      "responsibilitiesIntro": "My primary responsibilities in this project included",
+      "responsibilities": {
+        "research": "Conducting comprehensive user research including interviews, surveys, and competitive analysis",
+        "prototyping": "Creating wireframes, mockups, and interactive prototypes using Figma",
+        "interviews": "Planning and conducting user interviews to validate design decisions",
+        "collaboration": "Working closely with team members to integrate feedback and iterate on designs"
+      },
+      "designProcess": "The design process followed a structured approach: starting with extensive user research to understand current transcription workflows, followed by ideation sessions to generate potential solutions, wireframing to establish information architecture, and finally high-fidelity prototyping to test and validate our concepts.",
+      "outcome": "The final product was a comprehensive digital transcription tool that addressed the key pain points identified in our research. The tool featured an intuitive interface, efficient workflow management, and accessibility considerations that made transcription tasks significantly more manageable for our target users.",
+      "insights": "Through this project, I gained valuable insights into the importance of understanding existing user workflows before proposing digital solutions. We learned that successful digital tools must seamlessly integrate into established practices while providing clear improvements over current methods.",
+      "methodology": "We employed a mixed-methods approach, combining quantitative data from user surveys with qualitative insights from in-depth interviews. This methodology allowed us to validate our assumptions while discovering unexpected user needs and preferences.",
+      "deliverables": {
+        "prototype": "High-fidelity interactive prototype demonstrating core functionality",
+        "testing": "Comprehensive user testing results and recommendations",
+        "research": "Detailed user research report with insights and recommendations",
+        "brochure": "Professional presentation materials for stakeholder communication"
+      },
+      "reflection": "This project was particularly valuable in developing my skills in user research and iterative design. The experience of working directly with end users throughout the design process reinforced the importance of empathy in design and taught me to question assumptions at every stage of the process."
+    },
+
+    "cinesphere": {
+      "overview": "CineSphere is a full-stack web application that serves as a comprehensive movie database and discovery platform. Built as a personal project to explore modern web development technologies, it combines a robust backend API with an intuitive frontend interface for movie enthusiasts.",
+      "features": {
+        "database": "Comprehensive movie database with detailed information, ratings, and reviews",
+        "matching": "Personalized movie recommendation system based on user preferences",
+        "api": "RESTful API integration for real-time movie data and user interactions",
+        "authentication": "Secure user authentication and personalized user profiles",
+        "responsive": "Fully responsive design optimized for desktop and mobile devices"
+      },
+      "reflection": "This project was an excellent opportunity to apply full-stack development skills in a practical context. Building CineSphere taught me valuable lessons about API design, database optimization, and creating seamless user experiences across different devices. The project also reinforced the importance of clean code architecture and proper version control practices."
+    },
+
+    "farkle": {
+      "overview": "An Android mobile application implementation of the classic dice game Farkle, developed using Kotlin and Android Studio. This project focused on creating an engaging mobile gaming experience while exploring mobile UI/UX design principles and Android development best practices.",
+      "goals": {
+        "gameLoop": "Implement a complete, bug-free game loop following traditional Farkle rules",
+        "interface": "Design an intuitive and visually appealing mobile interface",
+        "ux": "Create smooth user interactions and engaging gameplay experience",
+        "features": "Develop additional features like player customization and game statistics",
+        "persistence": "Implement data persistence for game progress and user preferences"
+      },
+      "features": {
+        "startScreen": "Welcoming start screen with game setup and player configuration options",
+        "gameplay": "Complete implementation of Farkle rules with intuitive dice selection and scoring",
+        "avatars": "Customizable player avatars and personalization options",
+        "feedback": "Clear visual and audio feedback for game actions and scoring",
+        "persistence": "Local data storage for game progress and user achievements"
+      },
+      "processTitle": "Development Process",
+      "process": {
+        "research": "Game Rules Research",
+        "researchDesc": "Analyzed traditional Farkle rules and studied existing digital implementations",
+        "wireframing": "UI/UX Design",
+        "wireframingDesc": "Created wireframes and mockups focusing on mobile-first design principles",
+        "prototyping": "Rapid Prototyping",
+        "prototypingDesc": "Built functional prototypes to test gameplay mechanics and user flow",
+        "testing": "User Testing",
+        "testingDesc": "Conducted testing sessions with target users to refine gameplay and interface"
+      },
+      "uxTitle": "UX Considerations",
+      "ux": {
+        "material": "Implemented Material Design principles for consistent Android experience",
+        "smallScreens": "Optimized interface layout for various Android screen sizes and orientations",
+        "accessibility": "Incorporated accessibility features for users with different abilities"
+      },
+      "reflection": "Developing this Android application provided hands-on experience with mobile development constraints and opportunities. The project taught me valuable lessons about touch interface design, performance optimization for mobile devices, and the importance of following platform-specific design guidelines. Working within the Android ecosystem helped me understand the unique considerations required for mobile app development."
+    },
+
+    "research": {
+      "overview": "This academic research paper explores the complex relationship between users' perceptions of virtual rewards and their willingness to invest time versus money in digital platforms. The study addresses a growing area of interest in digital economics and user behavior, particularly relevant in the context of gaming, social media, and digital service platforms.",
+      "approach": "The research employed a mixed-methods approach, combining quantitative surveys with qualitative interviews to provide a comprehensive understanding of user motivations and decision-making processes regarding virtual rewards.",
+      "methodologyTitle": "Research Methodology",
+      "mixedMethod": "Mixed-Methods Research Design",
+      "methodology": {
+        "surveys": "Large-scale quantitative surveys to identify patterns in user behavior and preferences",
+        "interviews": "In-depth qualitative interviews to understand underlying motivations and thought processes",
+        "quantitative": "Statistical analysis of survey data to identify significant correlations and trends",
+        "thematic": "Thematic analysis of interview data to extract key insights and user motivations"
+      },
+      "abstractTitle": "Research Abstract",
+      "abstract": {
+        "part1": "This study investigates how users perceive and value virtual rewards in digital platforms, examining the trade-offs between time investment and monetary expenditure. Through a comprehensive analysis of user behavior patterns, the research identifies key factors that influence users' decisions to engage with virtual reward systems.",
+        "part2": "The findings reveal significant variations in user preferences based on demographic factors, platform engagement levels, and individual value systems. The research provides valuable insights into user psychology and decision-making processes that have important implications for platform design and monetization strategies.",
+        "part3": "The study contributes to the growing body of knowledge in digital economics and user experience research, offering practical recommendations for developers and designers working with virtual reward systems."
+      },
+      "impact": "The research findings have implications for digital platform designers, game developers, and researchers interested in user motivation and digital economics. The insights contribute to better understanding of how virtual rewards can be designed to provide genuine value to users while supporting sustainable business models.",
+      "keywordsTitle": "Keywords",
+      "keywords": "Virtual rewards, User behavior, Digital economics, Gaming psychology, User experience, Monetization strategies",
+      "readPaperTitle": "Read the Full Paper"
+    }
+  }
+}

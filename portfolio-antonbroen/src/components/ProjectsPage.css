@@ -1,0 +1,766 @@
+.projects-container {
+  padding: 60px 20px;
+  max-width: 900px;
+  min-height: 1200px;
+  margin: 0 auto;
+  font-family: 'Share Tech', monospace;
+  line-height: 1.7;
+  background-color: #e0e0e000;
+  position: relative;
+  z-index: 1;
+  /* Add content fade-in */
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out 0.8s, transform 0.8s ease-out 0.8s;
+}
+
+.bg-fade-in .projects-container {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.projects-bg {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  z-index: 0;
+  /* Remove background properties from here */
+}
+
+.parallax-bg {
+  position: fixed;
+ 
+  left: 0;
+  width: 100%;
+  height: 300vh; /* Make it larger to accommodate parallax movement */
+  background: var(--projects-bg) center center / cover no-repeat;
+  background-size: cover;
+  z-index: -2;
+  will-change: transform;
+}
+
+.projects-tabs-alt {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: flex-end;
+  margin-bottom: 32px;
+  width: 100%;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.projects-tabs-alt h1 {
+  flex: 1 1 0;
+  margin: 0;
+  padding: 16px 0 10px 0;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #868686;
+  text-align: center;
+  background: none;
+  border: none;
+  outline: none;
+  transition: color 0.2s;
+  cursor: pointer;
+  position: relative;
+  z-index: 1;
+  user-select: none;
+}
+
+.projects-tabs-alt h1.active {
+  color: #ffffff;
+}
+
+.projects-tabs-alt .tab-underline {
+  position: absolute;
+  bottom: 0;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 2px 2px 0 0;
+  width: 50%;
+  left: 0;
+  z-index: 0;
+  transition: left 0.4s cubic-bezier(.4,0,.2,1), background 0.2s;
+  pointer-events: none;
+}
+
+/* Add these fade-in styles to your existing ProjectsPage.css */
+
+/* Background fade-in effect */
+.projects-bg::before {
+  content: "";
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.65); /* Your existing dim overlay */
+  pointer-events: none;
+  z-index: -1;
+  /* Add fade-in transition */
+  opacity: 0;
+  transition: opacity 1.2s ease-out;
+}
+
+.projects-bg.bg-fade-in::before {
+  opacity: 1;
+}
+
+/* Black overlay that fades out to reveal background */
+.projects-bg::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh; /* Dynamic viewport height */
+  background: #000;
+  z-index: 0;
+  opacity: 1;
+  transition: opacity 1.2s ease-out 0.3s;
+  pointer-events: none;
+}
+
+.projects-bg.bg-fade-in::after {
+  opacity: 0;
+}
+
+.projects-tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+  justify-content: center;
+}
+
+.projects-tabs button {
+  background: #222;
+  color: #fff;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px 8px 0 0;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+  outline: none;
+}
+
+.projects-tabs button.active,
+.projects-tabs button:hover {
+  background: #16432d;
+  color: #fff;
+}
+
+.projects-title {
+  text-align: center;
+  font-size: 2.8rem;
+  margin-bottom: 60px;
+  border-bottom: 3px solid var(--accent);
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.project-article {
+  scroll-margin-top: 150px; /* Adjust based on fixed header height */
+  margin-bottom: 54px;
+  padding-bottom: 54px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+  background: #fafbfc;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+.project-article header {
+  margin-bottom: 18px;
+}
+
+.project-subheader {
+  background: rgba(22, 67, 45, 0.08);
+  border-left: 4px solid var(--accent);
+  padding: 12px 20px;
+  margin: 16px 0 24px 0;
+  border-radius: 6px;
+  font-size: 1.05rem;
+  color: var(--accent);
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(22,67,45,0.04);
+}
+
+.project-article h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  padding-top: 16px;
+  color: #111;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+}
+
+.project-article h3 {
+  margin-top: 6px;
+  font-size: 1.2rem;
+  text-align: left;
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.project-article section {
+  overflow: hidden; /* Ensures floated images don't affect section height */
+  padding-bottom: 12px;
+  padding-top: 12px;
+}
+
+.project-article p {
+  text-align: left;
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 1.08rem;
+  display: block;
+  max-width: 100%;
+}
+.project-article ul {
+  text-align: left;
+  list-style: disc inside;
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.project-article ul li {
+  margin-bottom: 8px;
+}
+
+.project-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.expand-icon {
+  position: absolute;
+  bottom: 26px;
+  right: 26px;
+  width: 32px;
+  height: 32px;
+  background: rgba(24,24,24,0.85);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.expand-icon::before {
+  content: "";
+  display: block;
+  width: 18px;
+  height: 18px;
+  background: url('../../public/expand_icon.svg') center center no-repeat;
+  background-size: contain;
+  opacity: 0.85;
+}
+
+/* Optional: fade in icon on hover */
+.project-image-wrapper:hover .expand-icon {
+  opacity: 1;
+  transition: opacity 0.2s;
+}
+.project-image {
+  border-radius: 8px;
+  margin: 10px 24px 10px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  background: #f5f5f5;
+  border: 1px solid #eaeaea;
+}
+
+/* Sizes */
+.project-image.square {
+  width: 340px;
+  height: 340px;
+  object-fit: cover;
+}
+
+.project-image.wide {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  margin: 24px auto;
+  display: block;
+}
+
+.project-image.tall {
+  width: 220px;
+  height: 340px;
+  object-fit: cover;
+  float: right;
+  margin: 10px 0 10px 24px;
+}
+
+/* Float helpers */
+.float-left {
+  float: left;
+  margin-right: 24px;
+  margin-bottom: 12px;
+}
+
+.float-right {
+  float: right;
+  margin-left: 24px;
+  margin-bottom: 12px;
+}
+
+/* Clearfix for floated images */
+.project-article::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.project-list {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.project-card {
+  position: relative;
+  background: #222;
+  border-radius: 18px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  width: 180px;
+  height: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  transition: transform 0.2s;
+  justify-content: flex-end;
+  margin: 0 12px 32px 12px;
+}
+
+.project-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  text-decoration: none;
+  color: #fff;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 3; /* ensure text is above overlay */
+}
+
+.project-thumb {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.project-card::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.85); /* dim overlay */
+  z-index: 2;
+  pointer-events: none;
+}
+
+.project-title {
+  position: relative;
+  z-index: 4;
+  padding: 18px 12px 24px 12px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+/* Separate style for the "View All Projects" button */
+.view-all-projects-btn {
+  display: inline-block;
+  margin: 24px auto 0 auto;
+  padding: 12px 32px;
+  color: #fff;
+  background: transparent;
+  border: 2px solid #fff;
+  border-radius: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.view-all-projects-btn:hover {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border-color: #fff;
+}
+
+.fixed-buttons {
+  position: fixed;
+  right: 32px;
+  bottom: 32px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  /* Add fade-in */
+  opacity: 0;
+  transition: opacity 0.6s ease-out 1.2s;
+}
+
+.bg-fade-in .fixed-buttons {
+  opacity: 1;
+}
+
+.fixed-btn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.fixed-btn img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+.fixed-btn:hover {
+  background: var(--accent-light);
+}
+
+.project-list-popup {
+  position: absolute;
+  right: 60px;
+  bottom: 0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  padding: 18px 24px;
+  min-width: 220px;
+  
+}
+
+.project-list-popup ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Share Tech', monospace;
+}
+
+.project-list-popup li {
+  margin-bottom: 12px;
+}
+
+.project-list-popup button {
+  background: none;
+  border: none;
+  color: var(--accent);
+  font-size: 1rem;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  padding: 6px 0;
+  transition: color 0.2s;
+}
+
+.project-list-popup button:hover {
+  color: #218c5b;
+  text-decoration: underline;
+}
+
+.clickable {
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+.clickable:hover {
+  box-shadow: 0 0 0 4px #218c5b33;
+}
+
+.img-modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0); /* start transparent */
+  backdrop-filter: blur(0px);           /* start no blur */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  cursor: zoom-out;
+  transition: background 0.35s cubic-bezier(.4,0,.2,1), backdrop-filter 0.35s cubic-bezier(.4,0,.2,1);
+}
+
+.img-modal.active {
+  background: rgba(0, 0, 0, 0.35); /* animate to dim */
+  backdrop-filter: blur(2px);            /* animate to blur */
+}
+
+.img-modal-content {
+  max-width: 80vw;
+  max-height: 80vh;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+  opacity: 0;
+  transform: scale(0.85);
+  transition: opacity 0.35s cubic-bezier(.4,0,.2,1), transform 0.35s cubic-bezier(.4,0,.2,1);
+}
+
+.img-modal-content.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.pdf-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+  border: 2px solid var(--accent);
+}
+
+.pdf-download-btn:hover {
+  background: var(--accent-light, #218c5b);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transform: translateY(-1px);
+}
+
+.pdf-download-btn:active {
+  transform: translateY(0);
+}
+
+.pdf-icon {
+  font-size: 1.2em;
+  opacity: 0.9;
+}
+
+@media (min-width: 769px) {
+  .parallax-bg {
+    /* Keep parallax effect on desktop */
+    background-attachment: scroll;
+  }
+}
+
+/* Mobile - Static fixed background that doesn't scroll */
+@media (max-width: 768px) {
+  .parallax-bg {
+    position: fixed;
+    top: 0;
+    height: 100vh;
+    height: 100dvh;
+    background-attachment: fixed;
+    transform: none !important; /* Disable parallax on mobile */
+  }
+  
+  .projects-container {
+    padding: 40px 20px;
+    min-height: 800px;
+    min-height: calc(100dvh - 100px);
+  }
+  
+  .projects-tabs-alt {
+    margin-bottom: 30px;
+  }
+  
+  .projects-tabs-alt h1 {
+    font-size: 1.8rem;
+    padding: 12px 20px;
+  }
+  
+  .project-article {
+    margin-bottom: 50px;
+  }
+  
+  .project-article h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+  }
+  
+  .project-article h3 {
+    font-size: 1.4rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+  }
+  
+  .project-subheader {
+    margin-bottom: 20px;
+  }
+  
+  .project-subheader p {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  
+  .project-image.wide {
+    margin-bottom: 20px;
+  }
+  
+  .project-image.square {
+    width: 100%;
+    float: none !important;
+    margin: 0 0 20px 0 !important;
+  }
+  
+  .project-image.float-left,
+  .project-image.float-right {
+    float: none !important;
+    margin: 0 0 20px 0 !important;
+    width: 100%;
+  }
+  
+  .project-image-wrapper .expand-icon {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .fixed-buttons {
+    right: 20px;
+    bottom: 20px;
+  }
+  
+  .fixed-btn {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .fixed-btn img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .project-list-popup {
+    right: 0;
+    bottom: 100px;
+    width: 280px;
+    max-width: calc(100vw - 40px);
+  }
+  
+  .project-list-popup ul li button {
+    font-size: 13px;
+    padding: 10px 12px;
+  }
+  
+  .pdf-download-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+  
+  .img-modal-content {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .projects-bg {
+    background-attachment: fixed !important;
+    background-size: cover !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    min-height: 100vh;
+    min-height: 100dvh; /* Dynamic viewport height */
+    min-height: 100svh; /* Small viewport height - fallback */
+    width: 100vw;
+  }
+  
+  .projects-container {
+    padding: 30px 16px;
+    min-height: 600px;
+    min-height: calc(100dvh - 100px);
+  }
+  
+  .projects-tabs-alt h1 {
+    font-size: 1.5rem;
+    padding: 10px 16px;
+  }
+  
+  .project-article h2 {
+    font-size: 1.7rem;
+  }
+  
+  .project-article h3 {
+    font-size: 1.2rem;
+  }
+  
+  .project-article p,
+  .project-article li {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  
+  .project-subheader p {
+    font-size: 12px;
+  }
+  
+  .fixed-buttons {
+    right: 16px;
+    bottom: 16px;
+  }
+  
+  .fixed-btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .fixed-btn img {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .project-list-popup {
+    width: 250px;
+    max-width: calc(100vw - 32px);
+  }
+  
+  .project-list-popup ul li button {
+    font-size: 12px;
+    padding: 8px 10px;
+  }
+  
+  .pdf-download-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 13px;
+  }
+}
+
+@supports not (height: 100dvh) {
+  @media (max-width: 768px) {
+    .projects-bg {
+      min-height: calc(100vh + 60px); /* Add extra height to compensate */
+    }
+  }
+}

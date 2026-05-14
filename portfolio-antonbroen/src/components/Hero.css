@@ -1,0 +1,214 @@
+.hero {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.hero.fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out 0.2s, transform 1s ease-out 0.2s;
+}
+
+.hero-content.fade-in-delayed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-image {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s ease-out 0.4s, transform 0.8s ease-out 0.4s;
+}
+
+.hero-image.fade-in-image {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hero-text h1 {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out 0.6s, transform 0.6s ease-out 0.6s;
+}
+
+.hero-text.fade-in-text h1 {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-text p {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out 0.8s, transform 0.6s ease-out 0.8s;
+}
+
+.hero-text.fade-in-text p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero content layout */
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 1s ease-out 0.2s, transform 1s ease-out 0.2s;
+}
+
+.hero-content.fade-in-delayed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Replace the .hero-buttons styles with this: */
+.hero-arrow {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out 1s, transform 0.6s ease-out 1s;
+}
+
+.hero-arrow.fade-in-arrow {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-down-btn {
+  background: none;
+  border: 2px solid var(--accent, #16432d);
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--accent, #16432d);
+  transition: all 0.3s ease;
+  animation: bounce 2s infinite;
+}
+
+.scroll-down-btn:hover {
+  background: var(--accent, #16432d);
+  color: #fff;
+  transform: translateY(-2px);
+  animation: none; /* Stop bouncing on hover */
+}
+
+.scroll-down-btn svg {
+  transition: transform 0.2s ease;
+}
+
+.scroll-down-btn:hover svg {
+  transform: translateY(2px);
+}
+
+/* Bouncing animation */
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-8px);
+  }
+  60% {
+    transform: translateY(-4px);
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .scroll-down-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+/* Add these media queries to your existing Hero.css */
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 40px 20px;
+    min-height: 70vh;
+    overflow-x: hidden;
+  }
+  
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+  
+  .hero-image {
+    order: -1;
+    margin-bottom: 20px;
+  }
+  
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+  
+  .hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  
+  .hero-text p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+  }
+  
+  .hero-arrow {
+    margin-top: 20px;
+  }
+  
+  .scroll-down-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 30px 16px;
+    min-height: 60vh;
+  }
+  
+  .hero-content {
+    gap: 20px;
+  }
+  
+  .hero-image img {
+    width: 160px;
+    height: 160px;
+  }
+  
+  .hero-text h1 {
+    font-size: 2rem;
+    margin-bottom: 12px;
+  }
+  
+  .hero-text p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+  
+  .scroll-down-btn {
+    width: 45px;
+    height: 45px;
+  }
+}
